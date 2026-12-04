@@ -38,3 +38,11 @@
 
 >  **Final Deliverable:** [دراسة شامله حول ال UI/UX و تصميم ويب سايت *سكنلي* لتأجير و شراء العقارات بداية من البحث و التحليل جتي التصميم و النموذج التفاعلي]
 ---
+
+## Project Plan
+(5 Weeks)
+
+---
+
+## Project Link
+https://www.figma.com/design/VawOAZrvjrbsCGZDmBU2Hh/832---Team4---%D8%B3%D9%83%D9%86%D9%84%D9%8A?node-id=0-1&t=9GtSiDA75zUuCVFY-1

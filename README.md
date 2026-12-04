@@ -45,4 +45,4 @@
 ---
 
 ## Project Link
-https://www.figma.com/design/VawOAZrvjrbsCGZDmBU2Hh/832---Team4---%D8%B3%D9%83%D9%86%D9%84%D9%8A?node-id=0-1&t=9GtSiDA75zUuCVFY-1
+Google Drive: https://drive.google.com/drive/folders/11mcGtzvXtCcZqU5l3YNjeE54oeeMWI4D?usp=sharing
